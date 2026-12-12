@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T05:04:39.620Z",
+  "fetchedAt": "2026-12-12T04:55:49.131Z",
   "gigs": [
     {
       "id": "0kfthfuod1638ps06d3t4oteir",
@@ -29,7 +29,7 @@
       "scheduledDate": null,
       "scheduledTime": null,
       "bitDescription": null,
-      "description": ""
+      "description": "Show 6p-8\n\nJeffrey Robert Larson Duo 6pm\nTumbling Daisies 7pm"
     },
     {
       "id": "577laab55ri5gfd1s7nshe2avu",
@@ -60,6 +60,36 @@
       "scheduledTime": null,
       "bitDescription": null,
       "description": ""
+    },
+    {
+      "id": "0h41ntd9lsaetg4291e3nlqnhf",
+      "date": "2027-05-02",
+      "startTime": null,
+      "endTime": null,
+      "endDate": "2027-05-10",
+      "venue": "DHGF",
+      "status": "hold",
+      "title": "(h) DHGF",
+      "location": "",
+      "city": null,
+      "region": null,
+      "showtime": null,
+      "ticketLink": null,
+      "ticketType": null,
+      "ticketLink2": null,
+      "ticketType2": null,
+      "onSaleDate": null,
+      "onSaleTime": null,
+      "lineup": null,
+      "eventName": null,
+      "eventImage": null,
+      "cover": null,
+      "age": null,
+      "streamingLink": null,
+      "scheduledDate": null,
+      "scheduledTime": null,
+      "bitDescription": null,
+      "description": "Submitted application for Duluth Homegrown Fest"
     },
     {
       "id": "753pnkstfff4ejqlrtgmb4ut2m",
